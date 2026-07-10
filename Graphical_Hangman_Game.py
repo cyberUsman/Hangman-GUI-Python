@@ -14,6 +14,7 @@ max_word_len = 6
 def load_words():
     global max_word_len
     print("Loading word list from file...")
+    print("\n")
     try:
         inFile = open(WORDLIST_FILENAME, 'r')
         line = inFile.readline()
